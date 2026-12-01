@@ -72,8 +72,3 @@
 | 🧪 **[Singlish Translator E2E Tests](https://github.com/Gagana0819/ITPM-assignment-1-IT23685116-)** | 34 Playwright end-to-end tests for a Singlish→Sinhala translator, run automatically on every push with GitHub Actions and an uploaded HTML report. | TypeScript · Playwright · GitHub Actions |
 
 ---
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" height="150" alt="GitHub stats"/>
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="150" alt="Top languages"/>
-</p>
