@@ -56,7 +56,7 @@
 **Design & Creative**  
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
 <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white"/>
-<img src="https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white"/>
+<img src="https://img.shields.io/badge/Illustrator-9999FF?style=flat-square&logo=adobeaillustrator&logoColor=white"/>
 
 **Currently learning:** Kubernetes · CI/CD pipelines · AWS · React Native
 
