@@ -74,6 +74,6 @@
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gagana0819&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight" height="150" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gagana0819&layout=compact&hide_border=true&theme=tokyonight" height="150" alt="Top languages"/>
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" height="150" alt="GitHub stats"/>
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="150" alt="Top languages"/>
 </p>
